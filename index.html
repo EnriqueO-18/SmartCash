@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartCash - Gestiona tus finanzas personales de forma inteligente con presupuestos, metas y recompensas">
+    <title>SmartCash - Tu app de finanzas personales</title>
+
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Raleway:300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <button id="hamburger-btn" class="hamburger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <div id="sidebar-menu">
+        <div class="sidebar-header">
+            <img src="img/logo.png" alt="SmartCash" class="sidebar-logo-img">
+            </div>
+        <ul class="sidebar-nav">
+            <li><a href="#home"><i class="fa fa-home"></i><span>Inicio</span></a></li>
+            <li><a href="#deals"><i class="fa fa-usd"></i><span>Planes</span></a></li>
+            <li><a href="#power"><i class="fa fa-star"></i><span>Características</span></a></li>
+            <li><a href="#screenshots"><i class="fa fa-mobile"></i><span>Capturas</span></a></li>
+            <li><a href="#team"><i class="fa fa-users"></i><span>Equipo</span></a></li>
+            <li><a href="#updates"><i class="fa fa-refresh"></i><span>Actualizaciones</span></a></li>
+            <li><a href="#contact"><i class="fa fa-envelope"></i><span>Contacto</span></a></li>
+        </ul>
+    </div>
+
+    <div id="main-content">
+        <header id="header">
+            <div class="header-left">
+                <div class="logo">
+                <a href="#home" class="logo-link">
+                  <img src="img/logo.png" alt="SmartCash" style="height: 45px;">
+                 </a>
+                </div>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-facebook"><i class="fa fa-facebook"></i></a>
+                <a href="#" class="social-twitter"><i class="fa fa-twitter"></i></a>
+                <a href="#" class="social-dribbble"><i class="fa fa-instagram"></i></a>
+                <a href="#" class="social-google"><i class="fa fa-linkedin"></i></a>
+            </div>
+        </header>
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="hero-content animated fadeInLeft">
+                            <h1>¡Controla tu dinero con <span class="highlight">SmartCash</span>!</h1>
+                            <p class="subtitle">La app que te ayuda a ahorrar, planificar y motivarte</p>
+                            <p class="description">
+                                Registra ingresos y gastos, crea presupuestos por categoría, recibe alertas inteligentes y gana recompensas por cumplir tus metas financieras. 
+                                ¡Ideal para trabajadores como tú!
+                            </p>
+                            <a href="#deals" class="btn-hero">
+                                VER PLANES
+                                <i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="hero-phones animated fadeInRight">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="deals" class="pricing-section">
+            <div class="container-fluid">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Elige tu plan</h2>
+                        <p>Prueba gratis 14 días. Todos los planes incluyen soporte y actualizaciones continuas.</p>
+                    </div>
+
+                    <div class="row pricing-row">
+                        <div class="col-md-3 col-sm-6">
+                            <div class="pricing-box">
+                                <div class="pricing-header lite">
+                                    <h3>Plan Lite</h3>
+                                </div>
+                                <div class="price-box">
+                                    <div class="price">GRATIS</div>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><i class="fa fa-check"></i> Registro básico de ingresos y gastos</li>
+                                    <li><i class="fa fa-check"></i> 1 presupuesto mensual</li>
+                                    <li><i class="fa fa-check"></i> Reportes simples</li>
+                                    <li><i class="fa fa-times"></i> Alertas personalizadas</li>
+                                    <li><i class="fa fa-times"></i> Recompensas</li>
+                                </ul>
+                                <button class="btn-pricing btn-download">DESCARGAR GRATIS</button>
+                                <p class="pricing-note">Sin tarjeta requerida</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="pricing-box">
+                                <div class="pricing-header personal">
+                                    <h3>Plan Personal</h3>
+                                </div>
+                                <div class="price-box">
+                                    <div class="price">S/.20 <span class="price-period">/ mes</span></div>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><i class="fa fa-check"></i> Transacciones ilimitadas</li>
+                                    <li><i class="fa fa-check"></i> Presupuestos por categoría</li>
+                                    <li><i class="fa fa-check"></i> Alertas de gasto</li>
+                                    <li><i class="fa fa-check"></i> 3 metas de ahorro</li>
+                                    <li><i class="fa fa-times"></i> Recompensas premium</li>
+                                </ul>
+                                <button class="btn-pricing btn-purchase">COMPRAR AHORA</button>
+                                <p class="pricing-note">Aceptamos todas las tarjetas</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="pricing-box featured">
+                                <img src="img/popular-badge.png" alt="Más Popular" class="popular-badge">
+                                <div class="pricing-header developer">
+                                    <h3>Plan Pro</h3>
+                                </div>
+                                <div class="price-box">
+                                    <div class="price">S/.30 <span class="price-period">/ mes</span></div>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><i class="fa fa-check"></i> Todo en Personal</li>
+                                    <li><i class="fa fa-check"></i> Alertas inteligentes + consejos</li>
+                                    <li><i class="fa fa-check"></i> Reportes avanzados con gráficos</li>
+                                    <li><i class="fa fa-check"></i> Recompensas: insignias y cupones</li>
+                                    <li><i class="fa fa-check"></i> Metas ilimitadas</li>
+                                    <li><i class="fa fa-check"></i> Soporte prioritario</li>
+                                </ul>
+                                <button class="btn-pricing btn-purchase">COMPRAR CON PAYPAL</button>
+                                <p class="pricing-note">Aceptamos todas las tarjetas</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-sm-6">
+                            <div class="pricing-box">
+                                <div class="pricing-header premium">
+                                    <h3>Plan Premium</h3>
+                                </div>
+                                <div class="price-box">
+                                    <div class="price">S/.50  <span class="price-period">/ mes</span></div>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li><i class="fa fa-check"></i> Todo en Pro</li>
+                                    <li><i class="fa fa-check"></i> Análisis predictivo de gastos</li>
+                                    <li><i class="fa fa-check"></i> Comunidad exclusiva</li>
+                                    <li><i class="fa fa-check"></i> Cupones premium en tiendas</li>
+                                    <li><i class="fa fa-check"></i> Exportar reportes PDF</li>
+                                </ul>
+                                <button class="btn-pricing btn-purchase">COMPRAR PREMIUM</button>
+                                <p class="pricing-note">Acceso total</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="team" class="team-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Nuestro Equipo</h2>
+                    <p>Estudiantes de Ingeniería de Software en UPC, apasionados por mejorar tu bienestar financiero</p>
+                </div>
+
+                <div class="row team-row">
+                    <div class="col-md-2 col-sm-4 col-xs-6">
+                        <div class="team-member">
+                            <div class="team-photo">
+                                <img src="img/team/adriano.jpg" alt="Adriano Mucha">
+                            </div>
+                            <h4>Adriano Mucha</h4>
+                            <span>Análisis y Documentación</span>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-sm-4 col-xs-6">
+                        <div class="team-member">
+                            <div class="team-photo">
+                                <img src="img/team/enrique.jpg" alt="Enrique Ochoa">
+                            </div>
+                            <h4>Enrique Ochoa</h4>
+                            <span>Programador y diseñador UX/UI </span>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-sm-4 col-xs-6">
+                        <div class="team-member">
+                            <div class="team-photo">
+                                <img src="img/team/renzo.jpg" alt="Renzo Santos">
+                            </div>
+                            <h4>Renzo Santos</h4>
+                            <span>Pruebas y Desarrollo</span>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-sm-4 col-xs-6">
+                        <div class="team-member">
+                            <div class="team-photo">
+                                <img src="img/team/victor.jpg" alt="Victor Pineda">
+                            </div>
+                            <h4>Victor Pineda</h4>
+                            <span>Diseño del Sistema</span>
+                        </div>
+                    </div>
+                    <div class="col-md-2 col-sm-4 col-xs-6">
+                        <div class="team-member">
+                            <div class="team-photo">
+                                <img src="img/team/nayely.jpg" alt="Nayely Vera">
+                            </div>
+                            <h4>Nayely Vera</h4>
+                            <span>Calidad y Validación</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="power" class="features-section">
+            <div class="container-fluid">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Características de SmartCash</h2>
+                        <p>Todo lo que necesitas para organizar tus finanzas de forma simple y motivadora</p>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-col">
+                            <div class="feature-box">
+                                <i class="fa fa-plus-circle"></i>
+                                <h4>Registro Fácil</h4>
+                                <p>Ingresa ingresos y a gastos en segundos con categorías personalizadas.</p>
+                            </div>
+                        </div>
+                        <div class="feature-col">
+                            <div class="feature-box">
+                                <i class="fa fa-pie-chart"></i>
+                                <h4>Presupuestos por Categoría</h4>
+                                <p>Crea "bolsillos" para alimentación, transporte, etc. y recibe alertas.</p>
+                            </div>
+                        </div>
+                        <div class="feature-col">
+                            <div class="feature-box">
+                                <i class="fa fa-bell"></i>
+                                <h4>Alertas Inteligentes</h4>
+                                <p>Notificaciones cuando te acerques al límite o olvides registrar.</p>
+                            </div>
+                        </div>
+                        <div class="feature-col">
+                            <div class="feature-box">
+                                <i class="fa fa-lightbulb-o"></i>
+                                <h4>Consejos Personalizados</h4>
+                                <p>Recomendaciones basadas en tus hábitos para ahorrar más.</p>
+                            </div>
+                        </div>
+                        <div class="feature-col">
+                            <div class="feature-box">
+                                <i class="fa fa-bar-chart"></i>
+                                <h4>Reportes Visuales</h4>
+                                <p>Gráficos claros de tu evolución financiera mes a mes.</p>
+                            </div>
+                        </div>
+                        <div class="feature-col">
+                            <div class="feature-box">
+                                <i class="fa fa-trophy"></i>
+                                <h4>Recompensas</h4>
+                                <p>Gana insignias y cupones al cumplir metas de ahorro.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="screenshots" class="screenshots-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Capturas de la App</h2>
+                    <p>Interfaz intuitiva y amigable para todos los usuarios</p>
+                </div>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/1.jpg" alt="Dashboard Principal">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/2.jpg" alt="Registro de Transacción">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/3.jpg" alt="Presupuestos">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/4.jpg" alt="Metas de Ahorro">
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style="margin-top: 30px;">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/5.jpg" alt="Reportes Mensuales">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/6.jpg" alt="Recompensas Ganadas">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/7.jpg" alt="Alertas Inteligentes">
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="screenshot-item">
+                            <img src="img/screenshots/8.jpg" alt="Configuración de Perfil">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="updates" class="updates-section">
+            <div class="container-fluid">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Evolución de SmartCash</h2>
+                        <p>Nuestro compromiso con la mejora continua</p>
+                    </div>
+
+                    <div class="timeline-container">
+                        <div class="timeline-line"></div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-badge green"></div>
+                            <div class="timeline-content right">
+                                <div class="timeline-date">
+                                    <strong>Oct 2025</strong>
+                                    <span>Sprint 3</span>
+                                </div>
+                                <div class="timeline-box">
+                                    <h4>Lanzamiento Oficial</h4>
+                                    <p>Versión 1.0 disponible en App Store y Google Play</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-badge blue"></div>
+                            <div class="timeline-content left">
+                                <div class="timeline-box">
+                                    <h4>Recompensas Activas</h4>
+                                    <p>Primeros usuarios ganan cupones en tiendas aliadas</p>
+                                </div>
+                                <div class="timeline-date">
+                                    <strong>Sep 2025</strong>
+                                    <span>Sprint 2</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="timeline-badge yellow"></div>
+                            <div class="timeline-content right">
+                                <div class="timeline-date">
+                                    <strong>Ago 2025</strong>
+                                    <span>Sprint 1</span>
+                                </div>
+                                <div class="timeline-box">
+                                    <h4>Prototipo Validado</h4>
+                                    <p>Pruebas de usabilidad con 50 trabajadores</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="testimonial" class="testimonial-section">
+            <div class="container-fluid">
+                <div class="container">
+                    <div class="testimonial-slider">
+                        <div class="testimonial-item active">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">
+                                SmartCash me ayudó a ahorrar S/300 al mes. Las alertas me mantienen en control.
+                            </p>
+                            <div class="testimonial-avatar">
+                                <img src="img/user1.jpg" alt="Juan Pérez">
+                            </div>
+                            <h4 class="testimonial-name">Juan Pérez</h4>
+                            <span class="testimonial-role">Operario de fábrica</span>
+                        </div>
+
+                        <div class="testimonial-item">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">
+                                Los cupones que gano por cumplir metas son geniales. ¡Ya canjeé uno en el supermercado!
+                            </p>
+                            <div class="testimonial-avatar">
+                                <img src="img/user2.jpg" alt="María López">
+                            </div>
+                            <h4 class="testimonial-name">Pedro López</h4>
+                            <span class="testimonial-role">Secretario</span>
+                        </div>
+
+                        <div class="testimonial-item">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">
+                                Fácil de usar y los gráficos me muestran claramente a dónde va mi dinero.
+                            </p>
+                            <div class="testimonial-avatar">
+                                <img src="img/user3.jpg" alt="Carlos Ramírez">
+                            </div>
+                            <h4 class="testimonial-name">Carla Ramírez</h4>
+                            <span class="testimonial-role">Conductora</span>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact-section">
+            <div class="container-fluid">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Contáctanos</h2>
+                        <p>¿Tienes dudas? Escríbenos y te respondemos en menos de 24 horas</p>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="contact-info">
+                                <h4>SmartCash Team</h4>
+                                <p>Universidad Peruana de Ciencias Aplicadas<br>Lima, Perú</p>
+                                <p><i class="fa fa-phone"></i> +51 987 654 321</p>
+                                <p><i class="fa fa-envelope"></i> team@smartcash.pe</p>
+                                <p><i class="fa fa-envelope"></i> soporte@smartcash.pe</p>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <form class="contact-form">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <input type="text" class="form-control" placeholder="Tu nombre" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <input type="email" class="form-control" placeholder="Tu email" required>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <select class="form-control">
+                                            <option>Elige un motivo</option>
+                                            <option>Información sobre planes</option>
+                                            <option>Soporte técnico</option>
+                                            <option>Colaboración</option>
+                                            <option>Otro</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <textarea class="form-control" rows="5" placeholder="Tu mensaje" required></textarea>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-12 text-right">
+                                        <button type="submit" class="btn-submit">ENVIAR MENSAJE</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer id="footer">
+            <div class="container-fluid">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <h4>Sobre SmartCash</h4>
+                            <p>Aplicación móvil desarrollada por estudiantes de Ingeniería de Software en UPC para ayudar a trabajadores a gestionar mejor sus finanzas personales.</p>
+                            <p><a href="#" class="footer-link">CONOCE MÁS</a></p>
+                        </div>
+                        <div class="col-md-3">
+                            <h4>Enlaces Rápidos</h4>
+                            <ul style="list-style: none; padding: 0;">
+                                <li><a href="#deals" style="color: #bdc3c7;">Planes</a></li>
+                                <li><a href="#power" style="color: #bdc3c7;">Características</a></li>
+                                <li><a href="#screenshots" style="color: #bdc3c7;">Capturas</a></li>
+                                <li><a href="#contact" style="color: #bdc3c7;">Contacto</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-3">
+                            <h4>Redes Sociales</h4>
+                            <div class="footer-tags">
+                                <a href="#">Facebook</a>
+                                <a href="#">Instagram</a>
+                                <a href="#">LinkedIn</a>
+                                <a href="#">Twitter</a>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <h4>Descarga la App</h4>
+                            <p><a href="#" class="footer-link">Google Play</a><br>
+                               <a href="#" class="footer-link">App Store</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="container-fluid">
+                    <p style="text-align:center; margin:0; color:#bdc3c7; font-size:14px;">
+                   © 2025 SmartCash - UPC | Todos los derechos reservados
+                       </p>
+                     </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        $(document).ready(function() {
+            var currentSlide = 0;
+            var totalSlides = $('.testimonial-item').length;
+            var autoSlideInterval;
+
+            function showSlide(index) {
+                $('.testimonial-item').removeClass('active');
+                $('.testimonial-dots .dot').removeClass('active');
+                $('.testimonial-item').eq(index).addClass('active');
+                $('.testimonial-dots .dot').eq(index).addClass('active');
+            }
+
+            $('.testimonial-dots .dot').click(function() {
+                currentSlide = $(this).index();
+                showSlide(currentSlide);
+                clearInterval(autoSlideInterval);
+                autoSlideInterval = setInterval(nextSlide, 5000);
+            });
+
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                showSlide(currentSlide);
+            }
+
+            autoSlideInterval = setInterval(nextSlide, 5000);
+        });
+    </script>
+
+</body>
+</html>
